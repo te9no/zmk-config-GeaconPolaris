@@ -5,12 +5,7 @@
     };
 };
 
-/*
- * The xiao_ble//zmk board qualifier adds a board CDC function. The right-hand
- * targets use the dedicated zmk-usb-logging CDC for both logs and the 1200-baud
- * trigger, so disable the unused board CDC to preserve the nRF52840 endpoint
- * budget. Left-hand Studio builds do not include this snippet.
- */
+/* Reserve the dedicated trigger port and avoid a redundant board CDC. */
 &board_cdc_acm_uart {
     status = "disabled";
 };

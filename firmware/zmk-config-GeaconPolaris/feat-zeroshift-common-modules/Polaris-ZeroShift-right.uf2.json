@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris-ZeroShift-right.uf2",
-    "sha256": "a313dc00210d140624866f571e642d3a7c7c036be6dcee951ba09ce43faff648"
+    "sha256": "b869af4b34ca88a72cdc4c78646d621ff1c4aad73d8940dad166975db69a01d1"
   },
   "generated": {
-    ".config": "5f34e488a0fef5794f5124e7f0a7bb2f3e55077feb7063011a576ea3e3ab4a06",
+    ".config": "95b26a30bd90afd97671a4c37edb229a4d13d683e99b0dfc6cf0c92fd917d931",
     "zephyr.dts": "c71d4c3f690586fd9472eca12b35f8d0ae37b31fb28802392ab105075fe4af7e"
   },
   "inputs": {
@@ -497,7 +497,7 @@
       }
     },
     "source": {
-      "commit": "821246a8679a41fab96b4a14aa4851dc305bf1ba",
+      "commit": "8d6c3e87bd309c3b96dff80609c868858ea49e92",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -509,12 +509,12 @@
       "untracked": {}
     }
   },
-  "run_id": "45936766965",
+  "run_id": "48726252433",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris-ZeroShift-right",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_R_Base rgbled_adapter",
-    "snippet": "polaris-zs-right zmk-usb-logging cdc-debug-boot"
+    "snippet": "polaris-zs-right zmk-usb-logging cdc-debug-boot scan-guard"
   }
 }

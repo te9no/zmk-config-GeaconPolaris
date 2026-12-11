@@ -1,11 +1,11 @@
 {
   "artifact": {
     "name": "Polaris-ZeroShift-left.uf2",
-    "sha256": "bdfa009f2676393bda94a5cf9d78b6ea8d3b1e461c746dcdb127fcc7b73462c8"
+    "sha256": "696bda74576e197fc0ef99ecb632e8d00725400d8440641b15d07f7e00d1891b"
   },
   "generated": {
-    ".config": "f0764e8eb681a61c3e0dac8f1b337c68084ce142421074abf31ebb2890acc044",
-    "zephyr.dts": "550f277b146f0d0828c484340654a73359ea9ce63a81631bbed5a4b73a7d9723"
+    ".config": "755c9a59196ac56d36b40353d32264407bfd1f88d5ccf6bcc2b3778315135dd3",
+    "zephyr.dts": "3a3dad46b498fdfa1c4449ab0112320eb164c3874192cf74c755ccc9ceb5e1eb"
   },
   "inputs": {
     "dependencies": {
@@ -497,7 +497,7 @@
       }
     },
     "source": {
-      "commit": "821246a8679a41fab96b4a14aa4851dc305bf1ba",
+      "commit": "8d6c3e87bd309c3b96dff80609c868858ea49e92",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -509,12 +509,12 @@
       "untracked": {}
     }
   },
-  "run_id": "45936766965",
+  "run_id": "48726252433",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris-ZeroShift-left",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "battery-voltage-divider-oversampling polaris-zs-left polaris-display studio-rpc-usb-uart cdc-boot"
+    "snippet": "battery-voltage-divider-oversampling polaris-zs-left polaris-display studio-rpc-usb-uart cdc-boot zmk-usb-logging scan-guard"
   }
 }

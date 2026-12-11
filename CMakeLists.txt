@@ -139,3 +139,5 @@ if(SNIPPET MATCHES "polaris-display")
   endfunction()
   cmake_language(DEFER DIRECTORY "${APPLICATION_SOURCE_DIR}" CALL polaris_select_display)
 endif()
+
+add_subdirectory(src/charlieplex-guard)

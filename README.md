@@ -49,6 +49,8 @@ experiments become maintainable firmware.
 - Seven layers: `DEF`, `FUNC`, `NUM`, `SNIPE`, `BT`, `SCROLL`, and `SSNIPE`.
 - Runtime combo and macro support for DYA Studio.
 - Device information, watchdog, key-switch, PMW3610, and stack-usage diagnostics.
+- Key press/release streamed by key position over Studio RPC (`zmk__input_stream`),
+  for the DYA Studio live view and key testers.
 - Portrait OLED with both battery levels, layer, BLE profile and status.
 - Local and GitHub Actions builds driven by the same `build.yaml`.
 
@@ -160,6 +162,8 @@ Polaris は Geacon 系譜の北極星です。実用できるキーボードで�
 - 接続した親機から左右の選択肢を読み込みます。
 - `DEF`, `FUNC`, `NUM`, `SNIPE`, `BT`, `SCROLL`, `SSNIPE` の 7 レイヤー。
 - DYA Studio の runtime combo / macro と各種診断機能に対応。
+- キーの押下／解放をキー位置で Studio RPC（`zmk__input_stream`）に通知。
+  DYA Studio のライブ表示やキーテスターで利用できます。
 - 左側の縦置き OLED に左右バッテリー、レイヤー、BLE profile と
   接続状態、アニメーションを表示。
 

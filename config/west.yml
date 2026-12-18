@@ -90,6 +90,10 @@ manifest:
       remote: cormoran
       revision: 9938a2c73c06d6e65ba2c0b68c9aa044a467eafc
       path: modules/zmk-module-devtool
+    - name: zmk-feature-input-stream
+      remote: cormoran
+      revision: aeb015908a42a7615ccdccc7feb3a10d23132a71
+      path: modules/zmk-feature-input-stream
     - name: zmk-driver-pmw3610-with-custom-studio-rpc
       remote: cormoran
       revision: 5c34ea0eec246a1c986111417cd779b53144629a

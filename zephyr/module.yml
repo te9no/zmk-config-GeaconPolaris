@@ -1,4 +1,6 @@
 build:
+  cmake: src/charlieplex-guard
+  kconfig: src/charlieplex-guard/Kconfig
   settings:
     board_root: .
     snippet_root: .

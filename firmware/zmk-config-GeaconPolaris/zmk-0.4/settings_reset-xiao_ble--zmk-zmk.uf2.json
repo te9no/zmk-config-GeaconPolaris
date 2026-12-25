@@ -4,7 +4,7 @@
     "sha256": "faca90937ca3cb4d2bf0398c5aed111ed44ff6806757734e7ef3df736edef86d"
   },
   "generated": {
-    ".config": "ff5525c5153663a80d113498c5871a27522d40f8ed01e2480cea4273ed55ec6b",
+    ".config": "2eabc5a201f70ef4e39810191fa1419c04611193609f35592b64ab05fd428042",
     "zephyr.dts": "0eb5fc92284a6f5c281aaf1efacf50fdf6666fa5f6d2121bb23675b52ef8152b"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,7 +503,7 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "board": "xiao_ble//zmk",

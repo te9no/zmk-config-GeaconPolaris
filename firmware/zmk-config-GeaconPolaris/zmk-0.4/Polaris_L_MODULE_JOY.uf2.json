@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_L_MODULE_JOY.uf2",
-    "sha256": "fad368767736b3f490323f44928c0f88847dda8dd10902749439f112cfd0a3ed"
+    "sha256": "37bea8c26b57493b9e507fb3c40c67bc90fdd0bff5a95320654a0795574584ea"
   },
   "generated": {
-    ".config": "6bcbd046bb45e85be9b81bdb1b825329f84ead02c3db4ba9553f5a381a9f447c",
+    ".config": "5d4f4d5d1d2fec2ec1f4767a5a029977e121dfe262655b3a50b095874e3f068d",
     "zephyr.dts": "cc72219ee58aaad651dd4139ff0e0e44ed26744ede5786cedb69b86f81d9bc3b"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_L_MODULE_JOY",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "JOY battery-voltage-divider-oversampling studio-rpc-usb-uart cdc-boot"
+    "snippet": "JOY battery-voltage-divider-oversampling studio-rpc-usb-uart cdc-boot scan-guard"
   }
 }

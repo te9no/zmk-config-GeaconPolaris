@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_L_MODULE_ENC.uf2",
-    "sha256": "c0dcc56ba24bcd58e70c3005cf12997b4e724dbf4d8c4cbb9e9c2b3d48e245d2"
+    "sha256": "70375cb5bbeef84a6969b983ed1b3b63ce0f727d2cf7d8bb3ac7a0b33886a3ff"
   },
   "generated": {
-    ".config": "c0c7155da3efb7a06d4dbf71465ea409b7e9fa1796bf297e4b43632b6c542672",
+    ".config": "e6dcb0ffdd89e297938e01ff2ed5d005e66d7b179cf9c9d7c68086295b0ff5b9",
     "zephyr.dts": "16b71b0e07e76ae16195c0dee2bd42fad7b43baa94fd128c2d6e5d91fbad557b"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_L_MODULE_ENC",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "ENC studio-rpc-usb-uart cdc-boot"
+    "snippet": "ENC studio-rpc-usb-uart cdc-boot scan-guard"
   }
 }

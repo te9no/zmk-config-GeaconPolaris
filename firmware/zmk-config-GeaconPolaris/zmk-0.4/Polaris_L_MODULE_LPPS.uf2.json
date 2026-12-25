@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_L_MODULE_LPPS.uf2",
-    "sha256": "79158d1ac005d45e6e8f101664c2af34ca1f96f4aefdf3a08044877b0fd5683c"
+    "sha256": "a45f78870c2ee1f0331e42bb46d40ec96b4e42a1c5d0b132797053dab00aa036"
   },
   "generated": {
-    ".config": "991ef59404d0ca81716cbe3f2d0b6164f5fc7311778f0458593eafd8bba4b6b2",
+    ".config": "2c14adc24cd09feda215ba4a95667fecc17df867e01776e96b15483b38e5dd86",
     "zephyr.dts": "2b17e8a6cbfbb61d824faa6b4627995993842b1cb094c52f0d366f4aa30f6254"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_L_MODULE_LPPS",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "LPPS studio-rpc-usb-uart cdc-boot"
+    "snippet": "LPPS studio-rpc-usb-uart cdc-boot scan-guard"
   }
 }

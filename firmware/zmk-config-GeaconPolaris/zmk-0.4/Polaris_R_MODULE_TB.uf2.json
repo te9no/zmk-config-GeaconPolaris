@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_R_MODULE_TB.uf2",
-    "sha256": "2dbb49c0036be7dbf3d2fa94b2137acac471bc646ce35ba779eab31f81186f78"
+    "sha256": "ccec29df7df62c4b3a25859060520d13c2e8928a7fae8b075596c394f2bd20b6"
   },
   "generated": {
-    ".config": "fe5db2be644cfb683a549bfb02ecd0b0f3564d649a8150024b0bc52c70a73c2b",
+    ".config": "6b699f33a87daefe1badebab1845d9b0163827cb5f63317b4c2b76ff8f97e8ac",
     "zephyr.dts": "0dcff47a8c60f6bbb7810aa6686fb6d86a3d79fa7547809f014a638c13bfaf33"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_R_MODULE_TB",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_R_Base rgbled_adapter",
-    "snippet": "TB_R zmk-usb-logging cdc-debug-boot"
+    "snippet": "TB_R zmk-usb-logging cdc-debug-boot scan-guard"
   }
 }

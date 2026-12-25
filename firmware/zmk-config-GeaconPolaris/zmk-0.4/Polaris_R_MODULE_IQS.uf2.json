@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_R_MODULE_IQS.uf2",
-    "sha256": "8939218df363347194f50ddaa037e0c7c12b15e0c0e06a22dd993b6dba2f01f8"
+    "sha256": "d05c0a55fa808ff55cb309e25c1449d156f63adc3817efa35b6a229cc1313bb0"
   },
   "generated": {
-    ".config": "af0d36a3fd9aa32d8cdcf12f9896cbfd7c5279d739ae05e469584ac3398a858d",
+    ".config": "85f9a1be09c148fa08e92d5b3b93af30db0fe02e5f4f6a9a5f5d9fd534c356d3",
     "zephyr.dts": "8993e620b0b9bee532ab1e0c0de3b7c44fea3c94ea79e1016c2e547c0dddcbbb"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_R_MODULE_IQS",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_R_Base rgbled_adapter",
-    "snippet": "IQS zmk-usb-logging cdc-debug-boot"
+    "snippet": "IQS zmk-usb-logging cdc-debug-boot scan-guard"
   }
 }

@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris_L_MODULE_TPD.uf2",
-    "sha256": "05e1dd47a08edb0db9f2266381d05ab28796257ca3d41c3bd7be4753d7a1e301"
+    "sha256": "bd3c1fb94da0cbaf87e2405026fa503e34eae85a055d680729d4323e752f680e"
   },
   "generated": {
-    ".config": "82633dcbacb4cdad36f53858a1daa6182a283f83d16c1c854c6c63830d189c88",
+    ".config": "f9e504a290090e96aea29e6ba332b6d20bee5ed19e88fca2ef7cb5ebdead67e3",
     "zephyr.dts": "89900dad039b86970d6ce0624c1a41dfabb58240f617b62fb78220fe2af64b82"
   },
   "inputs": {
@@ -491,7 +491,7 @@
       }
     },
     "source": {
-      "commit": "0255816bfe32722b78299be6cdc1ae4d88f1c3db",
+      "commit": "9f79f6bacc4251802878bcfbe5fd3a286a004625",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -503,12 +503,12 @@
       "untracked": {}
     }
   },
-  "run_id": "44903063088",
+  "run_id": "51743957449",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris_L_MODULE_TPD",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "TPD_L studio-rpc-usb-uart cdc-boot"
+    "snippet": "TPD_L studio-rpc-usb-uart cdc-boot scan-guard"
   }
 }

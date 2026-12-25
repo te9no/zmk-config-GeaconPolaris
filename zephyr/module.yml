@@ -1,5 +1,6 @@
 build:
   cmake: .
+  kconfig: src/charlieplex-guard/Kconfig
   settings:
     board_root: .
     dts_root: .

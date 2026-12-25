@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris-RC-right.uf2",
-    "sha256": "d1fa117c35fa458163ce61dddf5fe11d18272ae966a9363c7161961d112c1228"
+    "sha256": "2c2ef132db5aec7d011866b07a80ad2ff2a063c43e4b81add4d80170325dc37c"
   },
   "generated": {
-    ".config": "63590ba82d759cbcf0c03bb94b47b84ed42d4de4ec67cd5e93b0b65e843a867e",
+    ".config": "ed69db4a762506db492576863b8857a02e811dad460ea0c5af64df5f7a821079",
     "zephyr.dts": "e87b3f7a97869b41b0ecb714930b7451d29fbc09458ae235dc6942deca13c3c1"
   },
   "inputs": {
@@ -497,7 +497,7 @@
       }
     },
     "source": {
-      "commit": "c382c11dcdc486f9d04427d843abb5ae8d714668",
+      "commit": "0c9709f24c34dafdb7bc756f17782494b9c6fca7",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -509,12 +509,12 @@
       "untracked": {}
     }
   },
-  "run_id": "46828391895",
+  "run_id": "51743847088",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris-RC-right",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_R_Base rgbled_adapter",
-    "snippet": "polaris-zs-right polaris-rc-right studio-rpc-usb-uart cdc-boot"
+    "snippet": "polaris-zs-right polaris-rc-right studio-rpc-usb-uart cdc-boot scan-guard"
   }
 }

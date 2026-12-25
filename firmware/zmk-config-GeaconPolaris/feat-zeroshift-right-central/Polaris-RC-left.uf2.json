@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris-RC-left.uf2",
-    "sha256": "c0c5113143ce3adcdfb50eeb7cc4d328c4665b054ecb98172dbbd183f8135e99"
+    "sha256": "e4e34ddf7d38d19f0fe7fb6b725bccdee2cf9b8c3e71739547bcc8ac562174c1"
   },
   "generated": {
-    ".config": "86c4239418d888bbd4480781dc548a30efce0f25770a8edfd3e15e8537864e1b",
+    ".config": "9317d25814ce3316d0fb241784ebdc6ebba8368afbbe16d4d2e30ec6e8c27ebd",
     "zephyr.dts": "8660751e5c9b6b529f0b6440df6d1f5dc185ae2cc26a309d1540f402a1c8e3cd"
   },
   "inputs": {
@@ -497,7 +497,7 @@
       }
     },
     "source": {
-      "commit": "c382c11dcdc486f9d04427d843abb5ae8d714668",
+      "commit": "0c9709f24c34dafdb7bc756f17782494b9c6fca7",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -509,12 +509,12 @@
       "untracked": {}
     }
   },
-  "run_id": "46828391895",
+  "run_id": "51743847088",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris-RC-left",
     "board": "xiao_ble//zmk",
     "shield": "Polaris_L_Base rgbled_adapter nice_oled",
-    "snippet": "battery-voltage-divider-oversampling polaris-zs-left polaris-display polaris-rc-left"
+    "snippet": "battery-voltage-divider-oversampling polaris-zs-left polaris-display polaris-rc-left scan-guard"
   }
 }

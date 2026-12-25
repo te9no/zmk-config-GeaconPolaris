@@ -1,10 +1,10 @@
 {
   "artifact": {
     "name": "Polaris-ZeroShift-left.uf2",
-    "sha256": "366fb87699ed6deb84b710e8e2b6218a3bc40181876871b5190d8b042aa99d4d"
+    "sha256": "adab9aaf6949f09a27203c4cb106975cbaaaab87b41352aca0bf0aace9d872c5"
   },
   "generated": {
-    ".config": "5614d027ed131a1781fd157922863e9f9efcf75db8c3ba0fdac10654124b96aa",
+    ".config": "073417692e5c4a8dcf8f64acd227bcc05204a3719aac3a2d68271b8ba4ebeded",
     "zephyr.dts": "550f277b146f0d0828c484340654a73359ea9ce63a81631bbed5a4b73a7d9723"
   },
   "inputs": {
@@ -497,7 +497,7 @@
       }
     },
     "source": {
-      "commit": "c382c11dcdc486f9d04427d843abb5ae8d714668",
+      "commit": "0c9709f24c34dafdb7bc756f17782494b9c6fca7",
       "diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "dirty": false,
       "untracked": {}
@@ -509,7 +509,7 @@
       "untracked": {}
     }
   },
-  "run_id": "46828391895",
+  "run_id": "51743847088",
   "schema": 1,
   "target": {
     "artifact-name": "Polaris-ZeroShift-left",
